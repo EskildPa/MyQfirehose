@@ -3,10 +3,13 @@ How I got qfirehose on my Zyxel NR7101 with Openwrt
 
 Got Openwrt SDK from
 https://downloads.openwrt.org/releases/24.10.8/targets/ramips/mt7621/
+
 Unpacked and renamed the folder 'sdk'
+
 Unpacked qfirehose source to /home/eskild/qfirehose/tool-driver
 
 Made feeds.conf in sdk folder
+
 Made Makefile in /home/eskild/mypackages/utilities/qfirehose
 
 Followed instructions from Openwrt Helloworld:
